@@ -1,0 +1,2 @@
+# Blank Project
+A [project](https://livecodes.io/?x=https://github.com/smurfk516-wq/installation-progress-/tree/gh-pages/src) created by [smurfk516-wq](https://github.com/smurfk516-wq) on [LiveCodes](https://livecodes.io).
